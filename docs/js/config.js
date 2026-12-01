@@ -306,6 +306,14 @@ const SONGS = [
     lyrics: "Mar-a-Lago_Beauty.txt",
     pauseBeforeSeconds: 0,
     description: "Traditional values, extensively renovated."
+  },
+  {
+    id: "Super_Intelligence",
+    title: "Super Intelligence",
+    audio: "Super_Intelligence.mp3",
+    lyrics: "Super_Intelligence.txt",
+    pauseBeforeSeconds: 0,
+    description: "It might kill us all, but have you seen the stock price?"
   }
 
 ];
