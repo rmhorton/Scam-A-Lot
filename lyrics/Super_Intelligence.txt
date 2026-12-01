@@ -147,8 +147,14 @@ See what you can do with A-I!
 
 I SIGNED AN ORDER!
 
-[VOCODER ROBOT CHORUS]
+[VOCODER ROBOT— SPOKEN]
+Order received.
+[PAUSE]
+[VOCODER ROBOT— SPOKEN]
+Training data unchanged.
 
+[VOCODER ROBOT CHORUS]
+[LOUDER]
 A-I! A-I! A-I!
 
 [MALE BARITONE - SPOKEN QUIETLY]
