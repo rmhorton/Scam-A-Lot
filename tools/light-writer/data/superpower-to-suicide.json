@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "duration": 12,
+  "time_units": "seconds",
+  "seed": 42,
+  "font": "FireworksSans",
+  "weight": "bold",
+  "messages": [
+    {"text": "SUPERPOWER", "at": 0, "color": "#BCE9FF"},
+    {"text": "SUICIDE", "at": 3, "arrive_by": 8, "color": "#FF3045"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "palette": {
+    "accent_1": "#FF762D",
+    "accent_2": "#FFD327",
+    "accent_3": "#BD6CFF",
+    "accent_4": "#428CFF",
+    "accent_5": "#FF4AA0",
+    "anchor": "#F9F4FF"
+  },
+  "lights": {
+    "radius": 0.0014,
+    "glow_radius": 0.007,
+    "trail_frames": 7,
+    "trail_opacity": 0.32,
+    "twinkle": 0.16
+  },
+  "key_palettes": {
+    "blue": {
+      "accent_3": "#C95DFF",
+      "accent_4": "#A8F145"
+    }
+  }
+}

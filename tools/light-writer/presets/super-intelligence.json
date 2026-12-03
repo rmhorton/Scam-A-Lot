@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "sketch": "message-swarm",
+  "render": {
+    "width": 1920,
+    "height": 1080,
+    "frame_rate": 30,
+    "pixel_density": 1,
+    "background": "#000000"
+  },
+  "layout": {
+    "center": [
+      0.5,
+      0.5
+    ],
+    "width": 0.87,
+    "height": 0.24
+  },
+  "swarm": {
+    "count": 700,
+    "maximum_speed": 1.65,
+    "maximum_acceleration": 8,
+    "steering_response": 8,
+    "arrival_response": 4,
+    "separation_distance": 0.009,
+    "separation_strength": 0.45,
+    "alignment_strength": 0.18,
+    "wander_strength": 0.025,
+    "release_spread_seconds": 0.14,
+    "swap_interval_frames": 10,
+    "swap_minimum_improvement": 0.008,
+    "deadline_pull": 3.0
+  },
+  "export": {
+    "auto_start": true,
+    "start_seconds": 0,
+    "end_seconds": null,
+    "format": "mp4",
+    "bitrate_kbps": 16000,
+    "filename_prefix": "light-writer",
+    "include_audio": false,
+    "background": "#00FF00"
+  },
+  "fireworks": {
+    "letter_interval": 0.027,
+    "reveal_duration": 0.09,
+    "hold_duration": 0.48,
+    "decay_duration": 0.24
+  }
+}
