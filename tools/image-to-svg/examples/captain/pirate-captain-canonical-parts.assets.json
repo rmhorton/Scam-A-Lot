@@ -1,0 +1,1051 @@
+{
+  "format": "image-to-svg",
+  "version": 1,
+  "plate": {
+    "source": "pirate-captain-canonical-parts-grid-v0.3.png",
+    "background": {
+      "type": "color",
+      "value": "#ffffff",
+      "tolerance": 12
+    },
+    "layout": {
+      "type": "detectedGrid",
+      "expectedRows": 5,
+      "expectedColumns": 5,
+      "cellInset": 8,
+      "lineCoverage": 0.98
+    }
+  },
+  "defaults": {
+    "profile": "embedded_raster",
+    "quality": 3,
+    "deformation": "rigid",
+    "regionPolicy": "largest",
+    "boundaryWarningPixels": 3
+  },
+  "assets": [
+    {
+      "id": "pirate_captain_puppet",
+      "name": "Pirate Captain Calibration Puppet",
+      "rig": "toonscape-humanoid-v1-draft",
+      "tags": [
+        "pirate",
+        "captain",
+        "humanoid",
+        "calibration"
+      ],
+      "groups": [
+        {
+          "id": "legs",
+          "parent": "assembled_puppet",
+          "label": "limbs=legs",
+          "zIndex": 10
+        },
+        {
+          "id": "leg_left",
+          "parent": "legs",
+          "label": "limb=leg_left"
+        },
+        {
+          "id": "leg_right",
+          "parent": "legs",
+          "label": "limb=leg_right"
+        },
+        {
+          "id": "arms",
+          "parent": "assembled_puppet",
+          "label": "limbs=arms",
+          "zIndex": 15
+        },
+        {
+          "id": "arm_left",
+          "parent": "arms",
+          "label": "limb=arm_left"
+        },
+        {
+          "id": "arm_right",
+          "parent": "arms",
+          "label": "limb=arm_right"
+        },
+        {
+          "id": "body",
+          "parent": "assembled_puppet",
+          "label": "body=torso",
+          "zIndex": 20
+        },
+        {
+          "id": "head",
+          "parent": "assembled_puppet",
+          "label": "body=head",
+          "zIndex": 30
+        },
+        {
+          "id": "hair_back",
+          "parent": "head",
+          "label": "layer=hair_back",
+          "zIndex": 0
+        },
+        {
+          "id": "ears",
+          "parent": "head",
+          "label": "layer=ears",
+          "zIndex": 5
+        },
+        {
+          "id": "face_base",
+          "parent": "head",
+          "label": "layer=face_base",
+          "zIndex": 10
+        },
+        {
+          "id": "eyes",
+          "parent": "head",
+          "label": "feature=eyes",
+          "zIndex": 20
+        },
+        {
+          "id": "scleras",
+          "parent": "eyes",
+          "label": "layer=scleras",
+          "zIndex": 0
+        },
+        {
+          "id": "irises",
+          "parent": "eyes",
+          "label": "layer=irises",
+          "zIndex": 10
+        },
+        {
+          "id": "brows",
+          "parent": "head",
+          "label": "feature=eyebrows",
+          "zIndex": 30
+        },
+        {
+          "id": "nose_group",
+          "parent": "head",
+          "label": "feature=nose",
+          "zIndex": 35
+        },
+        {
+          "id": "mouth_group",
+          "parent": "head",
+          "label": "feature=mouth",
+          "zIndex": 40
+        },
+        {
+          "id": "hair_front_group",
+          "parent": "head",
+          "label": "layer=hair_front",
+          "zIndex": 50
+        },
+        {
+          "id": "hat_group",
+          "parent": "head",
+          "label": "accessory=hat",
+          "zIndex": 60
+        }
+      ],
+      "instances": [
+        {
+          "id": "thigh_left",
+          "parent": "leg_left",
+          "placement": {
+            "center": [
+              0.43,
+              0.7
+            ],
+            "size": [
+              0.13,
+              0.22
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "thigh"
+        },
+        {
+          "id": "lower_leg_left",
+          "parent": "leg_left",
+          "placement": {
+            "center": [
+              0.43,
+              0.84
+            ],
+            "size": [
+              0.11,
+              0.19
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "lower_leg"
+        },
+        {
+          "id": "foot_left",
+          "parent": "leg_left",
+          "placement": {
+            "center": [
+              0.42,
+              0.95
+            ],
+            "size": [
+              0.16,
+              0.1
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "foot"
+        },
+        {
+          "id": "thigh_right",
+          "parent": "leg_right",
+          "placement": {
+            "center": [
+              0.57,
+              0.7
+            ],
+            "size": [
+              0.13,
+              0.22
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "thigh"
+        },
+        {
+          "id": "lower_leg_right",
+          "parent": "leg_right",
+          "placement": {
+            "center": [
+              0.57,
+              0.84
+            ],
+            "size": [
+              0.11,
+              0.19
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "lower_leg"
+        },
+        {
+          "id": "foot_right",
+          "parent": "leg_right",
+          "placement": {
+            "center": [
+              0.58,
+              0.95
+            ],
+            "size": [
+              0.16,
+              0.1
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "foot"
+        },
+        {
+          "id": "upper_arm_left",
+          "parent": "arm_left",
+          "placement": {
+            "center": [
+              0.29,
+              0.48
+            ],
+            "size": [
+              0.13,
+              0.22
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "upper_arm"
+        },
+        {
+          "id": "forearm_left",
+          "parent": "arm_left",
+          "placement": {
+            "center": [
+              0.2,
+              0.61
+            ],
+            "size": [
+              0.11,
+              0.21
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "forearm"
+        },
+        {
+          "id": "hand_left",
+          "parent": "arm_left",
+          "placement": {
+            "center": [
+              0.16,
+              0.73
+            ],
+            "size": [
+              0.11,
+              0.13
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "open_hand"
+        },
+        {
+          "id": "upper_arm_right",
+          "parent": "arm_right",
+          "placement": {
+            "center": [
+              0.71,
+              0.48
+            ],
+            "size": [
+              0.13,
+              0.22
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "upper_arm"
+        },
+        {
+          "id": "forearm_right",
+          "parent": "arm_right",
+          "placement": {
+            "center": [
+              0.8,
+              0.61
+            ],
+            "size": [
+              0.11,
+              0.21
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "forearm"
+        },
+        {
+          "id": "hand_right",
+          "parent": "arm_right",
+          "placement": {
+            "center": [
+              0.84,
+              0.73
+            ],
+            "size": [
+              0.11,
+              0.13
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "open_hand"
+        },
+        {
+          "id": "torso",
+          "parent": "body",
+          "placement": {
+            "center": [
+              0.5,
+              0.51
+            ],
+            "size": [
+              0.38,
+              0.31
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "torso"
+        },
+        {
+          "id": "hair_rear",
+          "parent": "hair_back",
+          "placement": {
+            "center": [
+              0.5,
+              0.2
+            ],
+            "size": [
+              0.37,
+              0.25
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "hair_rear"
+        },
+        {
+          "id": "ear_left",
+          "parent": "ears",
+          "placement": {
+            "center": [
+              0.335,
+              0.23
+            ],
+            "size": [
+              0.07,
+              0.11
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "ear"
+        },
+        {
+          "id": "ear_right",
+          "parent": "ears",
+          "placement": {
+            "center": [
+              0.665,
+              0.23
+            ],
+            "size": [
+              0.07,
+              0.11
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "ear"
+        },
+        {
+          "id": "head_base",
+          "parent": "face_base",
+          "placement": {
+            "center": [
+              0.5,
+              0.23
+            ],
+            "size": [
+              0.34,
+              0.29
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "head_base"
+        },
+        {
+          "id": "sclera_left",
+          "parent": "scleras",
+          "placement": {
+            "center": [
+              0.44,
+              0.22
+            ],
+            "size": [
+              0.11,
+              0.055
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "sclera"
+        },
+        {
+          "id": "sclera_right",
+          "parent": "scleras",
+          "placement": {
+            "center": [
+              0.56,
+              0.22
+            ],
+            "size": [
+              0.11,
+              0.055
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "sclera"
+        },
+        {
+          "id": "iris_left",
+          "parent": "irises",
+          "placement": {
+            "center": [
+              0.44,
+              0.22
+            ],
+            "size": [
+              0.042,
+              0.042
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "iris"
+        },
+        {
+          "id": "pupil_left",
+          "parent": "irises",
+          "placement": {
+            "center": [
+              0.44,
+              0.22
+            ],
+            "size": [
+              0.018,
+              0.018
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 10,
+          "part": "pupil"
+        },
+        {
+          "id": "iris_right",
+          "parent": "irises",
+          "placement": {
+            "center": [
+              0.56,
+              0.22
+            ],
+            "size": [
+              0.042,
+              0.042
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "iris"
+        },
+        {
+          "id": "pupil_right",
+          "parent": "irises",
+          "placement": {
+            "center": [
+              0.56,
+              0.22
+            ],
+            "size": [
+              0.018,
+              0.018
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 10,
+          "part": "pupil"
+        },
+        {
+          "id": "eyebrow_left",
+          "parent": "brows",
+          "placement": {
+            "center": [
+              0.44,
+              0.175
+            ],
+            "size": [
+              0.095,
+              0.025
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "eyebrow"
+        },
+        {
+          "id": "eyebrow_right",
+          "parent": "brows",
+          "placement": {
+            "center": [
+              0.56,
+              0.175
+            ],
+            "size": [
+              0.095,
+              0.025
+            ],
+            "mirrorX": true,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "eyebrow"
+        },
+        {
+          "id": "nose",
+          "parent": "nose_group",
+          "placement": {
+            "center": [
+              0.5,
+              0.265
+            ],
+            "size": [
+              0.075,
+              0.105
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "nose"
+        },
+        {
+          "id": "mouth",
+          "parent": "mouth_group",
+          "placement": {
+            "center": [
+              0.5,
+              0.325
+            ],
+            "size": [
+              0.13,
+              0.052
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "mouth_neutral"
+        },
+        {
+          "id": "hair_front",
+          "parent": "hair_front_group",
+          "placement": {
+            "center": [
+              0.5,
+              0.135
+            ],
+            "size": [
+              0.39,
+              0.16
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "hair_front"
+        },
+        {
+          "id": "hat",
+          "parent": "hat_group",
+          "placement": {
+            "center": [
+              0.5,
+              0.065
+            ],
+            "size": [
+              0.4,
+              0.15
+            ],
+            "mirrorX": false,
+            "fit": "stretch"
+          },
+          "zIndex": 0,
+          "part": "hat"
+        }
+      ],
+      "parameters": {
+        "skinColor": {
+          "type": "color",
+          "default": "#f08a4f",
+          "targetPatterns": [
+            "paint=skin_base"
+          ]
+        },
+        "hairColor": {
+          "type": "color",
+          "default": "#e5a820",
+          "targetPatterns": [
+            "paint=hair_base"
+          ]
+        },
+        "irisColor": {
+          "type": "color",
+          "default": "#858414",
+          "targetPatterns": [
+            "paint=iris_base"
+          ]
+        }
+      },
+      "notes": "Initial placements are calibration defaults. Left and right instances remain independent despite sharing canonical sources.",
+      "parts": [
+        {
+          "id": "head_base",
+          "cell": [
+            0,
+            0
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "skin",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "hair_rear",
+          "cell": [
+            0,
+            1
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "hair",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "hair_front",
+          "cell": [
+            0,
+            2
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "hair",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "ear",
+          "cell": [
+            0,
+            3
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "skin",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "eyebrow",
+          "cell": [
+            0,
+            4
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "hair",
+          "quality": 2,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "sclera",
+          "cell": [
+            1,
+            0
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "sclera",
+          "quality": 2,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "iris",
+          "cell": [
+            1,
+            1
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "iris",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "pupil",
+          "cell": [
+            1,
+            2
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "pupil",
+          "quality": 2,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "nose",
+          "cell": [
+            1,
+            3
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "skin",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "mouth_neutral",
+          "cell": [
+            1,
+            4
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "mouth",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "torso",
+          "cell": [
+            2,
+            0
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "coat",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "upper_arm",
+          "cell": [
+            2,
+            1
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "coat",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "forearm",
+          "cell": [
+            2,
+            2
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "coat",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "open_hand",
+          "cell": [
+            2,
+            3
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "skin",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "fist",
+          "cell": [
+            2,
+            4
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "skin",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "thigh",
+          "cell": [
+            3,
+            0
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "trousers",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "lower_leg",
+          "cell": [
+            3,
+            1
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "trousers",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "foot",
+          "cell": [
+            3,
+            2
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "boot",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "mouth_smile",
+          "cell": [
+            3,
+            3
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "mouth",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "mouth_shout",
+          "cell": [
+            3,
+            4
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "mouth",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "pointing_hand",
+          "cell": [
+            4,
+            0
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "skin",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "gripping_hand",
+          "cell": [
+            4,
+            1
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "skin",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "hook_hand",
+          "cell": [
+            4,
+            2
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "hook",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "peg_leg",
+          "cell": [
+            4,
+            3
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "peg",
+          "quality": 3,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        },
+        {
+          "id": "hat",
+          "cell": [
+            4,
+            4
+          ],
+          "profile": "embedded_raster",
+          "paintPrefix": "hat",
+          "quality": 4,
+          "regionPolicy": "largest",
+          "outline": {
+            "mode": "smooth"
+          }
+        }
+      ]
+    }
+  ]
+}

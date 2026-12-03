@@ -1,0 +1,481 @@
+{
+  "format": "image-to-svg",
+  "version": 1,
+  "plate": {
+    "source": "exploded-parts.png",
+    "background": {
+      "type": "color",
+      "value": "#ffffff",
+      "tolerance": 10
+    }
+  },
+  "defaults": {
+    "profile": "mesh",
+    "regionPolicy": "largest",
+    "minArea": 10,
+    "mesh": {
+      "rows": 8,
+      "cols": 8
+    }
+  },
+  "assets": [
+    {
+      "id": "generic_inflatable_humanoid",
+      "name": "Generic Inflatable Humanoid",
+      "canvas": [
+        774,
+        887
+      ],
+      "reference": "assembled-reference.png",
+      "keepParts": false,
+      "parts": [
+        {
+          "id": "head",
+          "sourceBox": [
+            0.027,
+            0.17249154453213078,
+            0.201,
+            0.25591882750845546
+          ],
+          "anchor": [
+            0.5,
+            0.92
+          ]
+        },
+        {
+          "id": "torso",
+          "sourceBox": [
+            0.254,
+            0.0935738444193912,
+            0.301,
+            0.41149943630214203
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "upper_arm",
+          "sourceBox": [
+            0.588,
+            0.16347237880496054,
+            0.119,
+            0.27395715896279593
+          ],
+          "anchor": [
+            0.5,
+            0.1
+          ]
+        },
+        {
+          "id": "lower_arm",
+          "sourceBox": [
+            0.76,
+            0.2277339346110485,
+            0.102,
+            0.21645997745208567
+          ],
+          "anchor": [
+            0.5,
+            0.1
+          ]
+        },
+        {
+          "id": "upper_leg",
+          "sourceBox": [
+            0.246,
+            0.5715896279594137,
+            0.193,
+            0.36076662908680945
+          ],
+          "anchor": [
+            0.5,
+            0.08
+          ]
+        },
+        {
+          "id": "lower_leg",
+          "sourceBox": [
+            0.498,
+            0.6200676437429538,
+            0.145,
+            0.31228861330326946
+          ],
+          "anchor": [
+            0.5,
+            0.08
+          ]
+        },
+        {
+          "id": "hand",
+          "sourceBox": [
+            0.026,
+            0.6561443066516347,
+            0.184,
+            0.23562570462232243
+          ],
+          "anchor": [
+            0.5,
+            0.12
+          ]
+        },
+        {
+          "id": "foot",
+          "sourceBox": [
+            0.688,
+            0.7643742953776775,
+            0.192,
+            0.17474633596392333
+          ],
+          "anchor": [
+            0.5,
+            0.14
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "stack_back_limbs",
+          "label": "back limbs",
+          "zIndex": 0
+        },
+        {
+          "id": "stack_body",
+          "label": "body",
+          "zIndex": 1
+        },
+        {
+          "id": "stack_front_details",
+          "label": "front details",
+          "zIndex": 2
+        },
+        {
+          "id": "stack_head",
+          "label": "head",
+          "zIndex": 3
+        },
+        {
+          "id": "arm_left",
+          "pivot": [
+            286,
+            207
+          ],
+          "parent": "stack_back_limbs"
+        },
+        {
+          "id": "forearm_left",
+          "parent": "arm_left",
+          "pivot": [
+            226,
+            348
+          ]
+        },
+        {
+          "id": "hand_left",
+          "parent": "forearm_left",
+          "pivot": [
+            174,
+            455
+          ]
+        },
+        {
+          "id": "arm_right",
+          "pivot": [
+            488,
+            207
+          ],
+          "parent": "stack_back_limbs"
+        },
+        {
+          "id": "forearm_right",
+          "parent": "arm_right",
+          "pivot": [
+            548,
+            348
+          ]
+        },
+        {
+          "id": "hand_right",
+          "parent": "forearm_right",
+          "pivot": [
+            600,
+            455
+          ]
+        },
+        {
+          "id": "leg_left",
+          "pivot": [
+            330,
+            456
+          ],
+          "parent": "stack_back_limbs"
+        },
+        {
+          "id": "lower_leg_left",
+          "parent": "leg_left",
+          "pivot": [
+            330,
+            584
+          ]
+        },
+        {
+          "id": "foot_left",
+          "parent": "lower_leg_left",
+          "pivot": [
+            330,
+            767
+          ]
+        },
+        {
+          "id": "leg_right",
+          "pivot": [
+            444,
+            456
+          ],
+          "parent": "stack_back_limbs"
+        },
+        {
+          "id": "lower_leg_right",
+          "parent": "leg_right",
+          "pivot": [
+            444,
+            584
+          ]
+        },
+        {
+          "id": "foot_right",
+          "parent": "lower_leg_right",
+          "pivot": [
+            444,
+            767
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "id": "upper_leg_left_art",
+          "part": "upper_leg",
+          "parent": "leg_left",
+          "placement": {
+            "position": [
+              330,
+              456
+            ],
+            "scale": [
+              0.7,
+              0.55
+            ]
+          }
+        },
+        {
+          "id": "lower_leg_left_art",
+          "part": "lower_leg",
+          "parent": "lower_leg_left",
+          "placement": {
+            "position": [
+              330,
+              584
+            ],
+            "scale": [
+              0.88,
+              0.78
+            ]
+          }
+        },
+        {
+          "id": "foot_left_art",
+          "part": "foot",
+          "parent": "foot_left",
+          "placement": {
+            "position": [
+              330,
+              767
+            ],
+            "scale": [
+              0.76,
+              0.74
+            ]
+          }
+        },
+        {
+          "id": "upper_leg_right_art",
+          "part": "upper_leg",
+          "parent": "leg_right",
+          "placement": {
+            "position": [
+              444,
+              456
+            ],
+            "scale": [
+              0.7,
+              0.55
+            ],
+            "mirrorX": true
+          }
+        },
+        {
+          "id": "lower_leg_right_art",
+          "part": "lower_leg",
+          "parent": "lower_leg_right",
+          "placement": {
+            "position": [
+              444,
+              584
+            ],
+            "scale": [
+              0.88,
+              0.78
+            ],
+            "mirrorX": true
+          }
+        },
+        {
+          "id": "foot_right_art",
+          "part": "foot",
+          "parent": "foot_right",
+          "placement": {
+            "position": [
+              444,
+              767
+            ],
+            "scale": [
+              0.76,
+              0.74
+            ],
+            "mirrorX": true
+          }
+        },
+        {
+          "id": "upper_arm_left_art",
+          "part": "upper_arm",
+          "parent": "arm_left",
+          "placement": {
+            "position": [
+              286,
+              207
+            ],
+            "scale": [
+              0.82,
+              0.7
+            ],
+            "rotation": 25
+          }
+        },
+        {
+          "id": "lower_arm_left_art",
+          "part": "lower_arm",
+          "parent": "forearm_left",
+          "placement": {
+            "position": [
+              226,
+              348
+            ],
+            "scale": [
+              1.0,
+              0.76
+            ],
+            "rotation": 28
+          }
+        },
+        {
+          "id": "hand_left_art",
+          "part": "hand",
+          "parent": "hand_left",
+          "placement": {
+            "position": [
+              174,
+              455
+            ],
+            "scale": [
+              0.68,
+              0.66
+            ],
+            "rotation": 12
+          }
+        },
+        {
+          "id": "upper_arm_right_art",
+          "part": "upper_arm",
+          "parent": "arm_right",
+          "placement": {
+            "position": [
+              488,
+              207
+            ],
+            "scale": [
+              0.82,
+              0.7
+            ],
+            "rotation": -25,
+            "mirrorX": true
+          }
+        },
+        {
+          "id": "lower_arm_right_art",
+          "part": "lower_arm",
+          "parent": "forearm_right",
+          "placement": {
+            "position": [
+              548,
+              348
+            ],
+            "scale": [
+              1.0,
+              0.76
+            ],
+            "rotation": -28,
+            "mirrorX": true
+          }
+        },
+        {
+          "id": "hand_right_art",
+          "part": "hand",
+          "parent": "hand_right",
+          "placement": {
+            "position": [
+              600,
+              455
+            ],
+            "scale": [
+              0.68,
+              0.66
+            ],
+            "rotation": -12,
+            "mirrorX": true
+          }
+        },
+        {
+          "id": "torso",
+          "part": "torso",
+          "parent": "stack_body",
+          "placement": {
+            "position": [
+              387,
+              324
+            ],
+            "scale": [
+              0.94,
+              0.91
+            ]
+          }
+        },
+        {
+          "id": "head",
+          "part": "head",
+          "parent": "stack_head",
+          "placement": {
+            "position": [
+              387,
+              181
+            ],
+            "scale": [
+              0.91,
+              0.8
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
