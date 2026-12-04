@@ -18,7 +18,25 @@ look. The page previews on black when Background is set to Scene default.
 Choose Green screen or Blue screen to preview that background, then click
 Export MP4. The Super Intelligence preset exports on green by default.
 MP4 output is silent, 1920 × 1080 at 30 fps with the bundled presets. The
-page shows a download link when encoding finishes.
+page rebuilds the MP4 keyframe index for video editors before downloading
+and shows a download link when the file is ready.
+
+## Import into iMovie
+
+Current exports include an accurate keyframe index. If a clip from an earlier
+version flashes in iMovie, export it again or create a fresh editing copy from
+the existing MP4.
+Install FFmpeg once with `brew install ffmpeg` if you use Homebrew, then run
+this command from the Light Writer folder:
+
+```sh
+python3 light_writer_for_imovie.py "/path/to/Light Writer clip.mp4"
+```
+
+Import the new `-imovie.mp4` file into iMovie. For a larger ProRes LT editing
+file, add `--prores` before the input path. You can pass several input files
+in a single command. The script writes copies next to the source clips and
+preserves their resolution and frame rate.
 
 ## Scenes and looks
 

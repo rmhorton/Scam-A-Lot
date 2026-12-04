@@ -18,16 +18,25 @@ P5Capture.setDefaultOptions({disableUi:true,disableScaling:true});
 
 function status(message) { document.getElementById('status').textContent=message; }
 function fail(error) { console.error(error);status(`Error: ${error.message || error}`);noLoop(); }
-function downloadReady(blob, context, next) {
-  if(downloadURL) URL.revokeObjectURL(downloadURL);
-  downloadURL=URL.createObjectURL(blob);
+async function downloadReady(blob, context, next) {
   try {
-    const link=document.getElementById('download');
-    link.href=downloadURL;link.download=context.filename;link.hidden=false;
-    link.textContent=`Download ${context.filename} (${(blob.size/1048576).toFixed(1)} MB)`;
+    if (context.format === 'mp4') {
+      status('Indexing MP4 keyframes…');
+      blob = await repairMp4Keyframes(blob);
+    }
+    if (downloadURL) URL.revokeObjectURL(downloadURL);
+    downloadURL = URL.createObjectURL(blob);
+    const link = document.getElementById('download');
+    link.href = downloadURL;
+    link.download = context.filename;
+    link.hidden = false;
+    link.textContent = `Download ${context.filename} (${(blob.size / 1048576).toFixed(1)} MB)`;
     status('Video ready');
-  } finally {
-    next();
+    // The capture library's continuation downloads its original blob.
+    if (context.format === 'mp4') link.click();
+    else next();
+  } catch (error) {
+    fail(error);
   }
 }
 function freshJSONURL(path) {
