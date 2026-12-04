@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "id": "aerial-embers-v2",
+  "sketch": "fireworks-text",
+  "render": {
+    "width": 1920,
+    "height": 1080,
+    "frame_rate": 30,
+    "pixel_density": 1,
+    "background": "#00FF00"
+  },
+  "letters": {
+    "fill_mode": "filled",
+    "sample_spacing_px": 16,
+    "maximum_sources_per_letter": 200,
+    "position_jitter_px": 6,
+    "ignition_spread_seconds": 0.2,
+    "emission_duration": 0.25,
+    "initial_velocity_spread": 0.02,
+    "lifetime_variation": [
+      0.8,
+      1.15
+    ]
+  },
+  "sparks": {
+    "initial_per_source": 3,
+    "emission_per_source_per_second": 6,
+    "gravity": 0.025,
+    "wind_acceleration": 0.004,
+    "drag_per_second": 0.45,
+    "tail_seconds": 0.5,
+    "tail_samples": 5,
+    "radius": [
+      0.0055,
+      0.0011
+    ],
+    "twinkle": 0.5,
+    "fade_power": 1.4,
+    "turbulence_strength": 0.003,
+    "turbulence_scale": 0.08,
+    "turbulence_speed": 1.5
+  },
+  "launch": {
+    "enabled": true,
+    "duration": 0.7,
+    "origin_y": 1.04,
+    "tail_seconds": 0.16,
+    "sparks_per_second": 32,
+    "color": "#FFC77A",
+    "horizontal_offset": 0.04
+  },
+  "glow": {
+    "radius": 0.005,
+    "opacity": 0.18,
+    "passes": 2,
+    "hot_core_color": "#FFF4DD",
+    "hot_core_fraction": 0.35
+  },
+  "limits": {
+    "maximum_total_particles": 120000
+  },
+  "export": {
+    "auto_start": true,
+    "start_seconds": 0,
+    "end_seconds": null,
+    "format": "mp4",
+    "bitrate_kbps": 16000,
+    "filename_prefix": "superpower-suicide-fireworks-v2",
+    "include_audio": false
+  },
+  "notes": [
+    "Version 2: letter particles are filled by default, ignite over a short interval, and move freely under gravity and smooth turbulence.",
+    "sample_spacing_px and position_jitter_px are canvas pixels. Other distances use the shorter canvas dimension.",
+    "Text timing and colors are in the dataset. Reveal+hold+decay determine the ember lifetime, modified by lifetime_variation. Hold controls brightness, not a stationary shape."
+  ]
+}

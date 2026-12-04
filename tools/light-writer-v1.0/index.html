@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101217">
+  <title>Light Writer</title>
+  <style>
+    @font-face { font-family:FireworksSans; src:url('fonts/DejaVuSans-Bold.ttf') format('truetype'); font-weight:bold; }
+    * { box-sizing:border-box; }
+    body { margin:0;background:#101217;color:#ececf3;font:14px/1.5 system-ui,sans-serif; }
+    main { max-width:1320px;padding:24px clamp(14px,4vw,54px);margin:auto; }
+    header { display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px; }
+    h1 { font-size:clamp(24px,4vw,36px);letter-spacing:-.04em;margin:0; }
+    #status { color:#c9b5ff;margin:0; }
+    #stage { background:#000;aspect-ratio:16 / 9;border:1px solid #292b35;border-radius:16px;overflow:hidden; }
+    canvas { display:block;width:100%!important;height:auto!important; }
+    form { display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:16px 0; }
+    label { display:grid;gap:5px;color:#c1c3cf; }
+    select,button { font:inherit;color:#f6f4fa;background:#21232d;border:1px solid #454856;border-radius:8px;padding:8px 12px; }
+    button { cursor:pointer; }
+    button[name="export"] { background:#d1baff;color:#191325;border-color:#d1baff;font-weight:700; }
+    a { color:#d1baff; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><h1>Light Writer</h1><p id="status" role="status">Loading…</p></header>
+    <div id="stage"></div>
+    <form id="controls" action="./">
+      <label>Scene <select name="scene"><option value="super-intelligence">Super Intelligence</option><option value="superpower-suicide">Superpower Suicide</option></select></label>
+      <label>Effect <select name="effect"><option value="swarm">Message Swarm</option><option value="fireworks">Fireworks Text</option></select></label>
+      <label>Look <select name="look"><option value="classic">Classic</option><option value="pixie-dust">Pixie Dust</option></select></label>
+      <label>Background <select name="key"><option value="">Scene default</option><option value="black">Black</option><option value="green">Green screen</option><option value="blue">Blue screen</option></select></label>
+      <button name="replay" value="1">Preview</button>
+      <button name="export" value="1">Export MP4</button>
+    </form>
+    <a id="download" hidden>Download video</a>
+  </main>
+  <script src="vendor/p5.min.js"></script>
+  <script src="vendor/p5.capture.umd.min.js"></script>
+  <script src="lights.js"></script>
+  <script src="swarm.js"></script>
+  <script src="fireworks.js"></script>
+  <script src="mp4-keyframes.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>

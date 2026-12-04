@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "duration": 12,
+  "time_units": "seconds",
+  "seed": 42,
+  "font": "FireworksSans",
+  "weight": "bold",
+  "messages": [
+    {
+      "text": "ARTIFICIAL",
+      "at": 0,
+      "color_slot": "accent_1"
+    },
+    {
+      "text": "EXTREME",
+      "at": 2,
+      "arrive_by": 3.9,
+      "color_slot": "accent_2"
+    },
+    {
+      "text": "SUPREME",
+      "at": 4,
+      "arrive_by": 5.9,
+      "color_slot": "accent_3"
+    },
+    {
+      "text": "SUPERIOR",
+      "at": 6,
+      "arrive_by": 7.9,
+      "color_slot": "accent_4"
+    },
+    {
+      "text": "SUPER",
+      "at": 8,
+      "arrive_by": 10,
+      "color_slot": "accent_5"
+    }
+  ],
+  "fixed_line": {
+    "text": "INTELLIGENCE",
+    "color_slot": "anchor"
+  }
+}
